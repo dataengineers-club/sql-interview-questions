@@ -1,0 +1,34 @@
+product_id,product_name,category_id,list_price
+1,Phone Mini,2,399.00
+2,Phone Plus,2,699.00
+3,Phone Case,2,19.00
+4,Screen Guard,2,12.00
+5,Laptop 13,3,999.00
+6,Laptop 15,3,1299.00
+7,Laptop Sleeve,3,29.00
+8,Bluetooth Speaker,4,79.00
+9,Soundbar,4,199.00
+10,Earbuds,5,59.00
+11,Studio Headphones,5,149.00
+12,Kids Headphones,5,25.00
+13,Chef Knife,7,45.00
+14,Coffee Grinder,7,89.00
+15,Kettle,7,39.00
+16,Mug Set,7,24.00
+17,Desk Chair,8,189.00
+18,Standing Desk,8,449.00
+19,Bookshelf,8,129.00
+20,Castle Builders,10,25.00
+21,Space Traders,10,25.00
+22,Word Duel,10,25.00
+23,Dragon Quest Cards,10,25.00
+24,River Race,10,25.00
+25,Kart Racer,11,59.00
+26,Puzzle Island,11,39.00
+27,Galaxy Siege,11,69.00
+28,Gift Card 50,12,50.00
+29,Jazz Classics LP,13,32.00
+30,Synth Pop LP,13,28.00
+31,Old Model Charger,14,9.00
+32,Faded Poster,14,5.00
+33,Mystery Box,7,

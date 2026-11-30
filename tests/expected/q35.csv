@@ -1,0 +1,12 @@
+seq,customer_id,op,email,city,changed_at
+5067,101,I,hal@crm.test,Denver,2025-03-07 14:00:00
+5070,102,D,,,2025-03-08 00:00:00
+5066,103,U,jo@crm.test,Madrid,2025-03-07 10:00:03
+5068,104,U,kim@crm.test,Toronto,2025-03-07 18:00:00
+5063,107,D,,,2025-03-07 06:14:00
+5075,108,U,ana108@crm.test,Lisbon,2025-03-09 17:06:00
+5076,110,D,,,2025-03-09 20:57:00
+5078,115,U,hugo115@crm.test,Denver,2025-03-10 19:43:00
+5077,120,U,max120@crm.test,Madrid,2025-03-10 07:46:00
+5071,121,U,nora121@crm.test,Toronto,2025-03-08 00:08:00
+5073,130,U,wes130@crm.test,Denver,2025-03-09 00:01:00

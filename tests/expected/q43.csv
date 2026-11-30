@@ -1,0 +1,5 @@
+step_no,step,users,pct_of_previous,pct_of_signups
+1,signup,33,,100
+2,view_product,32,97,97
+3,add_to_cart,32,100,97
+4,purchase,28,87.5,84.8

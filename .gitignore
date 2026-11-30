@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.duckdb
+*.duckdb.wal
+
+# Letter/A4 cheat-sheet PDFs are published on the site, not in this repository
+cheatsheets/

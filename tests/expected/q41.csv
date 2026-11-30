@@ -1,0 +1,5 @@
+difference,order_id,customer_id,order_ts,status
+missing in target,1075,47,2025-03-12 10:37:35,pending
+unexpected in target,1075,47,2025-03-12 10:37:35,shipped
+missing in target,1203,94,2025-05-28 18:08:24,delivered
+unexpected in target,9001,12,2025-09-30 12:00:00,delivered

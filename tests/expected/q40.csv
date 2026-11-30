@@ -1,0 +1,11 @@
+check_name,row_key,bad_value
+customers.email not null,45,
+customers.email unique,63,noah.brooks63@shop.test
+customers.email unique,64,noah.brooks63@shop.test
+orders.status accepted values,1106,Delivered
+orders.status accepted values,1121,Delivered
+orders.status accepted values,1190,Delivered
+orders.status accepted values,1338,shipped 
+orders.status accepted values,1366,shipped 
+orders.status accepted values,1407,on_hold
+orders.status accepted values,1528,on_hold

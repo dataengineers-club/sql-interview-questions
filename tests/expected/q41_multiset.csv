@@ -1,0 +1,6 @@
+order_id,customer_id,order_ts,status,source_rows,target_rows
+1075,47,2025-03-12 10:37:35,pending,1,0
+1075,47,2025-03-12 10:37:35,shipped,0,1
+1203,94,2025-05-28 18:08:24,delivered,1,0
+1304,16,2025-07-17 12:31:54,pending,1,2
+9001,12,2025-09-30 12:00:00,delivered,0,1

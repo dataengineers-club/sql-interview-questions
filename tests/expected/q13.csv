@@ -1,0 +1,30 @@
+category_name,product_name,units_sold,row_num,rank_num,dense_rank_num
+Audio,Soundbar,53,1,1,1
+Audio,Bluetooth Speaker,50,2,2,2
+Board Games,Castle Builders,10,1,1,1
+Board Games,Space Traders,10,2,1,1
+Board Games,Dragon Quest Cards,7,3,3,2
+Board Games,Word Duel,7,4,3,2
+Board Games,River Race,5,5,5,3
+Clearance,Faded Poster,68,1,1,1
+Clearance,Old Model Charger,57,2,2,2
+Furniture,Standing Desk,58,1,1,1
+Furniture,Desk Chair,49,2,2,2
+Gift Cards,Gift Card 50,80,1,1,1
+Headphones,Earbuds,60,1,1,1
+Headphones,Studio Headphones,56,2,2,2
+Headphones,Kids Headphones,50,3,3,3
+Kitchen,Coffee Grinder,114,1,1,1
+Kitchen,Mug Set,94,2,2,2
+Kitchen,Kettle,67,3,3,3
+Kitchen,Chef Knife,51,4,4,4
+Laptops,Laptop 13,145,1,1,1
+Laptops,Laptop Sleeve,110,2,2,2
+Laptops,Laptop 15,68,3,3,3
+Phones,Phone Case,125,1,1,1
+Phones,Phone Mini,97,2,2,2
+Phones,Phone Plus,78,3,3,3
+Phones,Screen Guard,53,4,4,4
+Video Games,Galaxy Siege,72,1,1,1
+Video Games,Kart Racer,69,2,2,2
+Video Games,Puzzle Island,57,3,3,3
