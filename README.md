@@ -8,11 +8,9 @@ Companion repository for the book by [Vincent Charles](#about-the-author) (DataE
 
 ## Get the book
 
-Kindle and paperback listings are not live on Amazon yet. Until they are, use the book page:
-
-[dataengineers.club/books/sql-interview-questions](https://dataengineers.club/books/sql-interview-questions?utm_source=github&utm_medium=repo&utm_campaign=book01)
-
-Swap this section for the Amazon Kindle and paperback links once those ASINs are live.
+- Kindle: [SQL Interview Questions for Data Engineers](https://www.amazon.com/dp/B0HTKHJ41H) on Amazon
+- Paperback: coming soon
+- Book page: [dataengineers.club/books/sql-interview-questions](https://dataengineers.club/books/sql-interview-questions?utm_source=github&utm_medium=repo&utm_campaign=book01)
 
 ## SQL cheat sheets
 
