@@ -9,7 +9,7 @@ Companion repository for the book by [Vincent Charles](#about-the-author) (DataE
 ## Get the book
 
 - Kindle: [SQL Interview Questions for Data Engineers](https://www.amazon.com/dp/B0HTKHJ41H) on Amazon
-- Paperback: coming soon
+- Paperback: [SQL Interview Questions for Data Engineers (paperback)](https://www.amazon.com/dp/B0HTS1J5RD) on Amazon
 - Book page: [dataengineers.club/books/sql-interview-questions](https://dataengineers.club/books/sql-interview-questions?utm_source=github&utm_medium=repo&utm_campaign=book01)
 
 ## SQL cheat sheets
